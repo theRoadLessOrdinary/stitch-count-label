@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+
+	<name>Stitch Count Label</name>
+	<id>maps_edge.stitch_count_label</id>
+
+	<effect needs-live-preview="false">
+		<object-type>all</object-type>
+		<effects-menu>
+			<submenu name="Map's Edge Tools" translatable="no">
+				<submenu name="Embroidery" translatable="no">
+					<submenu name="Info" translatable="no" />
+				</submenu>
+			</submenu>
+		</effects-menu>
+		<menu-tip>Count the stitches Ink/Stitch makes for the selected objects and write the number as text just above and to the left of the selection.</menu-tip>
+	</effect>
+
+	<script>
+		<command location="inx" interpreter="python">stitch_count_label.py</command>
+	</script>
+
+</inkscape-extension>
