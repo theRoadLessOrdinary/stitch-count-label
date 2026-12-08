@@ -2,6 +2,8 @@
 
 An Inkscape extension that counts the stitches [Ink/Stitch](https://inkstitch.org) makes for the selected objects and writes the count on the canvas as text, such as "12,345 stitches", just above and to the left of the selection.
 
+![Stitch Count Label demo](docs/demo.gif)
+
 Menu: **Extensions > Map's Edge Tools > Embroidery > Info > Stitch Count Label** (extension ID `maps_edge.stitch_count_label`).
 
 ## Using it

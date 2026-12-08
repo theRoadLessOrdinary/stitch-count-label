@@ -15,7 +15,7 @@ import inkex
 from inkex import TextElement
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-INKSTITCH = os.path.join(HERE, '..', 'inkstitch', 'bin', 'inkstitch')
+INKSTITCH = os.path.join(os.environ.get('XDG_CONFIG_HOME') or os.path.expanduser('~/.config'), 'inkscape', 'extensions', 'inkstitch', 'bin', 'inkstitch')  # extension folders are symlinks, so HERE is not the extensions dir
 
 LABEL_SCREEN_PX = 14      # text height on screen at the current zoom
 OFFSET_SCREEN_PX = 4      # gap between the selection's corner and the text
